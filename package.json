@@ -1,0 +1,19 @@
+{
+  "name": "ai-trip-summary-generator",
+  "version": "1.0.0",
+  "description": "Premium AI-powered Logistics Trip Summary Generator Dashboard for driver logs and fleet metrics reviews.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y http-server -p 3000 -c-1 -o",
+    "dev": "npx -y http-server -p 3000 -c-1 -o"
+  },
+  "keywords": [
+    "logistics",
+    "dashboard",
+    "ai",
+    "trip-summarizer",
+    "gemini"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
